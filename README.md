@@ -43,5 +43,12 @@ Each tool-specific folder should document its own setup and deployment steps in 
 
 ### Versioning and Updates
 
-Overall repository changes and important updates to tools will be tracked in `CHANGELOG.md`. For detailed version notes, see that file.
+- **Changelog-driven**: Overall repository changes and important updates to tools are tracked in `CHANGELOG.md`. Each meaningful change (new tool, feature, or significant bug fix) should correspond to a new version entry.
+- **Version scheme**: Use semantic-style versions where practical (for example, `v0.1.1` for small fixes, `v0.2.0` for new tools or major features).
+- **Per-change workflow**:
+  - Make your code or content changes in the relevant tool folder.
+  - Update `CHANGELOG.md` under a new version heading, briefly summarizing what changed and which tool(s) were affected.
+  - Commit with a clear message that mentions the tool and the nature of the change (for example, `Add batch family export option to RevitBatchFamilySaver`).
+  - Push the commit to the GitHub repository so the changelog and history stay in sync.
+
 
