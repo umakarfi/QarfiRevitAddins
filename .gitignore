@@ -1,0 +1,39 @@
+## General
+.DS_Store
+Thumbs.db
+*.log
+
+## Visual Studio / .NET build output
+bin/
+obj/
+Debug/
+Release/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+## NuGet
+*.nupkg
+packages/
+*.snupkg
+
+## Revit / Add-in specific
+*.addin_backup
+*.addin~
+*.backup.rvt
+*.001.rvt
+*.002.rvt
+
+## Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+## Temporary / tooling
+*.tmp
+*.bak
+.idea/
+.vscode/
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>RevitBatchFamilySaver</Name>
+    <!--
+      IMPORTANT:
+      - Update the Assembly path below to the actual full path of the built DLL.
+      - Copy this .addin file to:
+          %AppData%\Autodesk\Revit\Addins\2022\
+    -->
+    <Assembly>C:\Users\usman.makarfi\Documents\Revit\QarfiRevitAddins\RevitBatchFamilySaver\bin\Release\net48\RevitBatchFamilySaver.dll</Assembly>
+    <!-- Generate your own GUID for production use if desired -->
+    <AddInId>8D83BC95-9D43-4C3E-8B7A-9C5B4E7743A3</AddInId>
+    <FullClassName>RevitBatchFamilySaver.BatchFamilySaverCommand</FullClassName>
+    <VendorId>USMAN</VendorId>
+    <VendorDescription>Usman Revit Tools</VendorDescription>
+  </AddIn>
+</RevitAddIns>
+
